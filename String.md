@@ -18,7 +18,7 @@ int main(){
 # String
 ```
 int main(){
-  string phrase = "The Priates King, Joy Boy:;
+  string phrase = "The Priates King, Joy Boy";
   cout << phrase.length();
   cout << phrase[2];
   cout << phrase.find("Joy", 0);

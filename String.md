@@ -1,6 +1,6 @@
 # print
 
-```
+```cpp
 #include <iostream>
 #include <string>
 

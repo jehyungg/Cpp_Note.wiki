@@ -1,6 +1,6 @@
 # print
 
-'''
+```
 #include <iostream>
 #include <string>
 
@@ -13,4 +13,4 @@ int main(){
     cout << "He is " << Age << " years old." << endl;
     return 0;
 }
-'''
+```

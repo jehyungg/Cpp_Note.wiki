@@ -14,3 +14,15 @@ int main(){
     return 0;
 }
 ```
+
+# String
+```
+int main(){
+  string phrase = "The Priates King, Joy Boy:;
+  cout << phrase.length();
+  cout << phrase[2];
+  cout << phrase.find("Joy", 0);
+  cout << phrase.substr(12, 4);
+  
+  return 0;
+}

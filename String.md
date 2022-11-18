@@ -16,7 +16,7 @@ int main(){
 ```
 
 # String
-```
+```cpp
 int main(){
   string phrase = "The Priates King, Joy Boy";
   cout << phrase.length();

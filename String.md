@@ -18,11 +18,11 @@ int main(){
 # String
 ```cpp
 int main(){
-  string phrase = "The Priates King, Joy Boy";
-  cout << phrase.length();
-  cout << phrase[2];
-  cout << phrase.find("Joy", 0);
-  cout << phrase.substr(12, 4);
+  string phrase = "The Priates King, Joy Boy" << endl;
+  cout << phrase.length() << endl;
+  cout << phrase[2] << endl;
+  cout << phrase.find("Joy", 0) << endl;
+  cout << phrase.substr(12, 4) << endl;
   
   return 0;
 }
